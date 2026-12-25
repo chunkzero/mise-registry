@@ -1,9 +1,36 @@
 {
   "repository": "chunkzero/rpp",
   "channels": {
-    "nightly": "0.1.0-nightly.20261225205616.g915b039b9212"
+    "nightly": "0.1.0-nightly.20261225205616.g915b039b9212",
+    "beta": "0.1.0-alpha.1"
   },
   "versions": [
+    {
+      "version": "0.1.0-alpha.1",
+      "tag": "v0.1.0-alpha.1",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/chunkzero/rpp/releases/download/v0.1.0-alpha.1/rpp-0.1.0-alpha.1-linux-x64.tar.gz",
+          "sha256": "dc782c4062edf2d995070922e99ad81c9965b7bffb6c4f805b175e384332fdec"
+        },
+        "linux-arm64": {
+          "url": "https://github.com/chunkzero/rpp/releases/download/v0.1.0-alpha.1/rpp-0.1.0-alpha.1-linux-arm64.tar.gz",
+          "sha256": "efac5c4d22af5e363a0dc1744cf96ab17a79ed127e8e074b54500cab13287b9d"
+        },
+        "darwin-x64": {
+          "url": "https://github.com/chunkzero/rpp/releases/download/v0.1.0-alpha.1/rpp-0.1.0-alpha.1-darwin-x64.tar.gz",
+          "sha256": "b793408b4aca10c9c7e9cb129ed1b87ba90472643f419b5ab18d863924923556"
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/chunkzero/rpp/releases/download/v0.1.0-alpha.1/rpp-0.1.0-alpha.1-darwin-arm64.tar.gz",
+          "sha256": "8a65150eddb5d1f565ad1ed1bc0c43d06f1bc840a0843b24a712006721f995a0"
+        },
+        "windows-x64": {
+          "url": "https://github.com/chunkzero/rpp/releases/download/v0.1.0-alpha.1/rpp-0.1.0-alpha.1-windows-x64.tar.gz",
+          "sha256": "461d272b0091ef7ede7effa6f24f3bbbe6203fda0b69aedd1f130332bea7f7ce"
+        }
+      }
+    },
     {
       "version": "0.1.0-nightly.20261005044045.g335e6702930a",
       "tag": "v0.1.0-nightly.20261005044045.g335e6702930a",
