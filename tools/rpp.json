@@ -1,7 +1,7 @@
 {
   "repository": "chunkzero/rpp",
   "channels": {
-    "nightly": "0.1.0-nightly.20261008133812.g121b31a3e9a2"
+    "nightly": "0.1.0-nightly.20261225205616.g915b039b9212"
   },
   "versions": [
     {
@@ -105,6 +105,32 @@
         "windows-x64": {
           "url": "https://github.com/chunkzero/rpp/releases/download/v0.1.0-nightly.20261008133812.g121b31a3e9a2/rpp-0.1.0-nightly.20261008133812.g121b31a3e9a2-windows-x64.tar.gz",
           "sha256": "a9b2eafb28c100b5f42e67d2d8994dd53a3abcb5cf19918f413b7938432d7e6a"
+        }
+      }
+    },
+    {
+      "version": "0.1.0-nightly.20261225205616.g915b039b9212",
+      "tag": "v0.1.0-nightly.20261225205616.g915b039b9212",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/chunkzero/rpp/releases/download/v0.1.0-nightly.20261225205616.g915b039b9212/rpp-0.1.0-nightly.20261225205616.g915b039b9212-linux-x64.tar.gz",
+          "sha256": "6fe12133d2a7ddc68dcc13698975146bf6c534297c365e04857acee168788520"
+        },
+        "linux-arm64": {
+          "url": "https://github.com/chunkzero/rpp/releases/download/v0.1.0-nightly.20261225205616.g915b039b9212/rpp-0.1.0-nightly.20261225205616.g915b039b9212-linux-arm64.tar.gz",
+          "sha256": "8e5812f9dbeaebf35fb0d242245e52916bf9470e51b466cfd89696c954f7ce06"
+        },
+        "darwin-x64": {
+          "url": "https://github.com/chunkzero/rpp/releases/download/v0.1.0-nightly.20261225205616.g915b039b9212/rpp-0.1.0-nightly.20261225205616.g915b039b9212-darwin-x64.tar.gz",
+          "sha256": "b42bb4a2ce49ba9d7c5ba83abdb3a70016fefb272bc2f85a064dee32e7bb923b"
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/chunkzero/rpp/releases/download/v0.1.0-nightly.20261225205616.g915b039b9212/rpp-0.1.0-nightly.20261225205616.g915b039b9212-darwin-arm64.tar.gz",
+          "sha256": "7d71c83bd3aaebd70308fca7fb2f988209443315c273dbf7c0b369c8df62ee2f"
+        },
+        "windows-x64": {
+          "url": "https://github.com/chunkzero/rpp/releases/download/v0.1.0-nightly.20261225205616.g915b039b9212/rpp-0.1.0-nightly.20261225205616.g915b039b9212-windows-x64.tar.gz",
+          "sha256": "ccd243a382ff48a3e72a8ea4313bac71b882ba152565fcd0fa78e326e911f6bf"
         }
       }
     }
