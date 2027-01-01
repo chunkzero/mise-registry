@@ -1,7 +1,7 @@
 {
   "repository": "chunkzero/chunk",
   "channels": {
-    "nightly": "0.1.0-nightly.20261226225647.g313a7a24d0fc"
+    "nightly": "0.1.0-nightly.20261231025553.gcdcf9630cd7a"
   },
   "versions": [
     {
@@ -309,6 +309,28 @@
         "windows-x64": {
           "url": "https://github.com/chunkzero/chunk/releases/download/v0.1.0-nightly.20261226225647.g313a7a24d0fc/chunk-0.1.0-nightly.20261226225647.g313a7a24d0fc-windows-x64.tar.gz",
           "sha256": "39cc9d723bc01b17a2f53ecb3cdae0f6bb5eb8afbe783a0fe0da0be199a2d760"
+        }
+      }
+    },
+    {
+      "version": "0.1.0-nightly.20261231025553.gcdcf9630cd7a",
+      "tag": "v0.1.0-nightly.20261231025553.gcdcf9630cd7a",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/chunkzero/chunk/releases/download/v0.1.0-nightly.20261231025553.gcdcf9630cd7a/chunk-0.1.0-nightly.20261231025553.gcdcf9630cd7a-linux-x64.tar.gz",
+          "sha256": "f8996f613a3efff28522b01b2bf61a4ad6cacdedff980f58082ad3367451788d"
+        },
+        "linux-arm64": {
+          "url": "https://github.com/chunkzero/chunk/releases/download/v0.1.0-nightly.20261231025553.gcdcf9630cd7a/chunk-0.1.0-nightly.20261231025553.gcdcf9630cd7a-linux-arm64.tar.gz",
+          "sha256": "6b4d28643a7636db487d7008120ea1546fd8034327f3bc926511edf85c9a9327"
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/chunkzero/chunk/releases/download/v0.1.0-nightly.20261231025553.gcdcf9630cd7a/chunk-0.1.0-nightly.20261231025553.gcdcf9630cd7a-darwin-arm64.tar.gz",
+          "sha256": "1c3c0b236a3ec5d7bfa5ca880261b451a6f3e2e6cde00973641961b7291d6bd7"
+        },
+        "windows-x64": {
+          "url": "https://github.com/chunkzero/chunk/releases/download/v0.1.0-nightly.20261231025553.gcdcf9630cd7a/chunk-0.1.0-nightly.20261231025553.gcdcf9630cd7a-windows-x64.tar.gz",
+          "sha256": "dc44bd571702a0c1e12eb26c4f54066987cdda4e1dbd3bfe80d13ea40c74c44c"
         }
       }
     }
